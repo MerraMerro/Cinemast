@@ -1,0 +1,190 @@
+
+body {
+    background-color: #f8f9fa;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #e83e8c;
+    box-shadow: 0 0 0 0.25rem rgba(232, 62, 140, 0.25);
+}
+
+.btn-primary {
+    background-color: #e83e8c;
+    border-color: #e83e8c;
+}
+
+.navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: #fff;
+}
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #212529 !important;
+}
+.navbar-brand .fa-play-circle {
+    color: #E13B8B;
+    margin-right: 8px;
+}
+.navbar-nav .nav-link {
+    font-weight: 500;
+    color: #6c757d;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #E13B8B;
+}
+.navbar-icons a {
+    color: #212529;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+.navbar-icons a:hover {
+    color: #E13B8B;
+}
+
+.movie-carousel-container {
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.swiper-slide {
+    width: 280px; 
+    background-color: transparent;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: #333;
+    top: 40%;
+}
+.swiper-button-prev:after,
+.swiper-button-next:after {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.movie-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.poster-container {
+    position: relative;
+}
+
+.duration-overlay {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+.movie-card-body {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.movie-title {
+    font-weight: bold;
+    color: #343a40;
+    font-size: 1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.btn-watch-now {
+    background-color: transparent;
+    border: 1px solid #dee2e6;
+    color: #495057;
+    font-weight: 500;
+    width: 100%;
+    margin-top: 10px;
+}
+.btn-watch-now:hover {
+    background-color: #e83e8c;
+    border-color: #e83e8c;
+    color: white;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    margin: 4px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.seat:not(.booked):hover {
+    background-color: #fce4ec; 
+    border-color: #e83e8c;
+}
+
+.seat.selected {
+    background-color: #e83e8c; 
+    border-color: #e83e8c;
+}
+
+.seat.booked {
+    background-color: #6c757d;
+    color: white;
+    cursor: not-allowed;
+    border-color: #6c757d;
+}
+
+.navbar {
+    transition: background-color 0.3s;
+}
+
+.dropdown-menu {
+    border-radius: 0.5rem;
+    border: 1px solid #eee;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+
+.dropdown-item {
+    padding: 0.5rem 1rem;
+}
+
+.dropdown-item i {
+    width: 20px;
+    margin-right: 8px;
+    text-align: center;
+    color: #6c757d;
+}
+
+.dropdown-item:active {
+    background-color: #e83e8c;
+    color: #fff;
+}
+.dropdown-item.text-danger:active i {
+    color: #fff;
+}
